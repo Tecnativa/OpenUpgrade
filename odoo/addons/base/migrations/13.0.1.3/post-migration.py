@@ -116,7 +116,7 @@ def company_missing_favicons(env):
 @openupgrade.migrate()
 def migrate(env, version):
     res_lang_week_start_map_values(env)
-    fix_res_partner_image(env)
+    # fix_res_partner_image(env)
     ir_actions_binding_type_views(env)
     fill_ir_cron_lastcall(env)
     fill_arch_prev(env)
@@ -124,7 +124,7 @@ def migrate(env, version):
         env.cr, 'base', 'migrations/13.0.1.3/noupdate_changes.xml')
     fill_ir_attachment_legacy_name(env)
     delete_noupdate_records(env)
-    company_missing_favicons(env)
+    # company_missing_favicons(env)
     # Activate back the noupdate flag on the group
     openupgrade.logged_query(
         env.cr, """

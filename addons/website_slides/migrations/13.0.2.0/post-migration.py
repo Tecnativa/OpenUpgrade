@@ -204,7 +204,7 @@ def assign_slide_owner(env):
 
 @openupgrade.migrate()
 def migrate(env, version):
-    convert_image_attachments(env)
+    # convert_image_attachments(env)
     fill_slide_sequence(env)
     convert_slide_categories(env)
     unique_channel_tokens(env)

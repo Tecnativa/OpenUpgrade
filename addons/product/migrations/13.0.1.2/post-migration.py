@@ -124,7 +124,7 @@ def adapt_pricelist_settings(env):
 def migrate(env, version):
     openupgrade.load_data(
         env.cr, "product", "migrations/13.0.1.2/noupdate_changes.xml")
-    convert_image_attachments(env)
+    # convert_image_attachments(env)
     empty_template_pricelist_company(env)
     adapt_pricelist_settings(env)
     sql.drop_index(

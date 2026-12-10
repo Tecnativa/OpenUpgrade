@@ -32,4 +32,4 @@ def migrate(env, version):
             'simple_report_template',
         ],
     )
-    convert_image_attachments(env)
+    # convert_image_attachments(env)

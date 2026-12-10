@@ -63,7 +63,7 @@ def fill_website_sale_product_image_name(env):
 def migrate(env, version):
     env["product.public.category"]._parent_store_compute()
     fill_website_sale_product_image_name(env)
-    convert_image_attachments(env)
+    # convert_image_attachments(env)
     move_fields_from_invoice_to_moves(env)
     openupgrade.delete_records_safely_by_xml_id(env, _unlink_by_xmlid)
     openupgrade.load_data(env.cr, 'website_sale', 'migrations/13.0.1.0/noupdate_changes.xml')

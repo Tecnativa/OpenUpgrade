@@ -33,5 +33,5 @@ def convert_image_attachments(env):
 
 @openupgrade.migrate()
 def migrate(env, version):
-    convert_image_attachments(env)
+    # convert_image_attachments(env)
     openupgrade.load_data(env.cr, 'hr', 'migrations/13.0.1.1/noupdate_changes.xml')
